@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guitar Pedals Guide</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e293b, #020617);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      color: #94a3b8;
+      margin-top: 10px;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .pedals {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin: 10px 0 15px;
+      object-fit: cover;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Guitar Pedals 101</h1>
+    <p>Your simple guide to essential guitar effects</p>
+  </header>
+
+  <main>
+    <h2>Popular Types of Guitar Pedals</h2>
+    <div class="pedals">
+
+      <div class="card">
+        <h3>Distortion</h3>
+        <img src="https://via.placeholder.com/300x180?text=Distortion+Pedal" alt="Distortion Pedal">
+        <p>Adds aggressive crunch and sustain. Perfect for rock and metal tones.</p>
+      </div>
+
+      <div class="card">
+        <h3>Overdrive</h3>
+        <img src="https://via.placeholder.com/300x180?text=Overdrive+Pedal" alt="Overdrive Pedal">
+        <p>Warmer and smoother than distortion, great for blues and classic rock.</p>
+      </div>
+
+      <div class="card">
+        <h3>Delay</h3>
+        <img src="https://via.placeholder.com/300x180?text=Delay+Pedal" alt="Delay Pedal">
+        <p>Repeats your signal with adjustable timing for ambient or rhythmic effects.</p>
+      </div>
+
+      <div class="card">
+        <h3>Reverb</h3>
+        <img src="https://via.placeholder.com/300x180?text=Reverb+Pedal" alt="Reverb Pedal">
+        <p>Simulates room or hall acoustics, adding depth and space to your sound.</p>
+      </div>
+
+      <div class="card">
+        <h3>Chorus</h3>
+        <img src="https://via.placeholder.com/300x180?text=Chorus+Pedal" alt="Chorus Pedal">
+        <p>Creates a thick, shimmering sound by slightly duplicating your signal.</p>
+      </div>
+
+      <div class="card">
+        <h3>Wah</h3>
+        <img src="https://via.placeholder.com/300x180?text=Wah+Pedal" alt="Wah Pedal">
+        <p>Foot-controlled filter that produces the classic "wah-wah" sound.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Guitar Pedals Guide | Simple Demo Website</p>
+  </footer>
+
+</body>
+</html>
